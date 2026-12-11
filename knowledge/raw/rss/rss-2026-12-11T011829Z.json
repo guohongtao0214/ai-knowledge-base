@@ -1,0 +1,422 @@
+[
+  {
+    "source": "rss",
+    "source_id": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://blog.goose.love/posts/agents-md-benchmarks/",
+    "source_url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+    "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "source_url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://arxiv.org/html/2605.10754",
+    "source_url": "https://arxiv.org/html/2605.10754",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+    "source_url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+    "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://arxiv.org/abs/2605.29713",
+    "source_url": "https://arxiv.org/abs/2605.29713",
+    "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://alexwang.ai/posts/associative-memory/",
+    "source_url": "https://alexwang.ai/posts/associative-memory/",
+    "title": "You could have invented transformers from memory",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://tomclancy.info/joshua-judges-ruth.html",
+    "source_url": "https://tomclancy.info/joshua-judges-ruth.html",
+    "title": "Catching prompt injections hidden in PDFs",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://www.youtube.com/watch?v=5D7QPOIZ7gY",
+    "source_url": "https://www.youtube.com/watch?v=5D7QPOIZ7gY",
+    "title": "Reflections on Rust in the LLM Age",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Lobsters AI/ML",
+      "rss_category": "comprehensive"
+    },
+    "fetched_at": "2026-12-11T01:18:30Z",
+    "published_at": "2026-12-11T01:18:30Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "source_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/recall-eval",
+    "source_url": "https://huggingface.co/blog/recall-eval",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "title": "Edge AI in wonderland",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source_url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "title": "Evaluating agents entirely on the Hub",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/video-trainium3",
+    "source_url": "https://huggingface.co/blog/video-trainium3",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/training-swarms",
+    "source_url": "https://huggingface.co/blog/training-swarms",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/agentic-evals",
+    "source_url": "https://huggingface.co/blog/agentic-evals",
+    "title": "How to build and maintain an agentic evaluation",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "source_url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "source_url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "title": "Why your fine-tuning job takes longer than the FLOPs say",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/moe-expert-streaming",
+    "source_url": "https://huggingface.co/blog/moe-expert-streaming",
+    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "source_url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/3d-lora-finetuning",
+    "source_url": "https://huggingface.co/blog/3d-lora-finetuning",
+    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/qvac/botpsy",
+    "source_url": "https://huggingface.co/blog/qvac/botpsy",
+    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/token-pooling",
+    "source_url": "https://huggingface.co/blog/token-pooling",
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/cwe-bench",
+    "source_url": "https://huggingface.co/blog/cwe-bench",
+    "title": "CWE-bench v2: More coverage, quality, and transparency",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/transformers-mic",
+    "source_url": "https://huggingface.co/blog/transformers-mic",
+    "title": "Transformers Model Integration Contracts",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  },
+  {
+    "source": "rss",
+    "source_id": "https://huggingface.co/blog/announcing-project-protostar",
+    "source_url": "https://huggingface.co/blog/announcing-project-protostar",
+    "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+    "description": "",
+    "author": "",
+    "metadata": {
+      "rss_source": "Hugging Face Blog",
+      "rss_category": "company-blog"
+    },
+    "fetched_at": "2026-12-11T01:18:31Z",
+    "published_at": "2026-12-11T01:18:31Z"
+  }
+]
