@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261230-001",
+  "title": "Anthropic's hidden tracking tool in Claude",
+  "source": "rss",
+  "source_url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+  "source_id": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+  "summary": "干跑模式采集内容，尚未经过 AI 分析生成详细中文摘要。该内容通过自动化流水线采集，来源于 RSS 或 GitHub Trending，已自动标记标签和分类，评分和质量分析有待后续 AI 处理。内容简介：Anthropic's hidden tracking tool in Claude",
+  "tags": [
+    "AI",
+    "Tool",
+    "Open Source"
+  ],
+  "category": "tool",
+  "language": "zh",
+  "status": "draft",
+  "fetched_at": "2026-12-30T16:02:44Z",
+  "published_at": "2026-12-30T16:02:44Z",
+  "analyzed_at": "2026-12-30T16:02:44Z",
+  "metadata": {
+    "rss_source": "Lobsters AI/ML",
+    "rss_category": "comprehensive"
+  },
+  "score": 6,
+  "highlights": [
+    "干跑模式未进行 LLM 分析"
+  ],
+  "score_reason": "干跑模式默认评分"
+}
